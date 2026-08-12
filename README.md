@@ -15,6 +15,14 @@ Run the script with Python:
 python add.py 2 3
 ```
 
+## Testing
+
+Run the test suite with pytest:
+
+```bash
+pytest
+```
+
 ## Contributing
 
 Small, safe improvements welcome (typo fixes, docs tweaks, tests).
